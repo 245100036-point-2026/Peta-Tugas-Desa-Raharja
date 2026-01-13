@@ -1,0 +1,11 @@
+var json_MasjidAtauTempatIbadah_5 = {
+"type": "FeatureCollection",
+"name": "MasjidAtauTempatIbadah_5",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "1", "nama_msj": "Masjid atau Pura", "keterangan": "Masjid atau Pura", "foto": "D:\\Master Peta Terbaru\\Desa Raharja\\Desa Raharja\\foto\\masjid-raharja-khoirul-ummah_169 (1).jpeg" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 122.463895771297373, 0.737627574742007 ], [ 122.464041882904539, 0.737567224295569 ], [ 122.463952945404515, 0.737417936349116 ], [ 122.46390847665451, 0.737459228759837 ], [ 122.463844949868786, 0.737351233224105 ], [ 122.463746483350917, 0.73741476000983 ], [ 122.463895771297373, 0.737627574742007 ] ] ] ] } },
+{ "type": "Feature", "properties": { "id": "2", "nama_msj": "Masjid atau Pura", "keterangan": "Masjid atau Pura", "foto": "D:\\Master Peta Terbaru\\Desa Raharja\\Desa Raharja\\foto\\masjid-raharja-khoirul-ummah_169 (1).jpeg" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 122.46525524451188, 0.738396248849275 ], [ 122.46535688736904, 0.738354956438554 ], [ 122.465299713261885, 0.738256489920681 ], [ 122.465223481119011, 0.738304135009975 ], [ 122.46525524451188, 0.738396248849275 ] ] ] ] } },
+{ "type": "Feature", "properties": { "id": "3", "nama_msj": "Masjid atau Pura", "keterangan": "Masjid atau Pura", "foto": "D:\\Master Peta Terbaru\\Desa Raharja\\Desa Raharja\\foto\\masjid-raharja-khoirul-ummah_169 (1).jpeg" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 122.466479723306691, 0.739306270054781 ], [ 122.466551190940635, 0.739271330322632 ], [ 122.466500369512048, 0.739158570277971 ], [ 122.466447959913836, 0.739191921840476 ], [ 122.466479723306691, 0.739306270054781 ] ] ] ] } },
+{ "type": "Feature", "properties": { "id": "4", "nama_msj": "Masjid atau Pura", "keterangan": "Masjid atau Pura", "foto": "D:\\Master Peta Terbaru\\Desa Raharja\\Desa Raharja\\foto\\masjid-raharja-khoirul-ummah_169 (1).jpeg" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 122.466505134020935, 0.744232772287726 ], [ 122.466624246744175, 0.744148599296641 ], [ 122.466551190940592, 0.744064426305555 ], [ 122.466470194288789, 0.744115247734135 ], [ 122.466505134020935, 0.744232772287726 ] ] ] ] } }
+]
+}
